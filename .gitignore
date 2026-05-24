@@ -1,0 +1,34 @@
+# ================================
+# Spring Boot / Maven (backend)
+# ================================
+campus-helpdesk/target/
+campus-helpdesk/.mvn/wrapper/maven-wrapper.jar
+campus-helpdesk/*.log
+
+# ================================
+# React / Node (frontend)
+# ================================
+campus-helpdesk-ui/node_modules/
+campus-helpdesk-ui/dist/
+campus-helpdesk-ui/.vite/
+
+# ================================
+# Secrets & config
+# ================================
+campus-helpdesk/src/main/resources/application.properties
+
+# ================================
+# IDE & OS
+# ================================
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ================================
+# Claude Code (local session data)
+# ================================
+.claude/
